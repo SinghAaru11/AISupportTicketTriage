@@ -1,0 +1,28 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+
+# Streamlit
+.streamlit/
+
+# Testing
+.pytest_cache/
+
+# Data and Models (We ignore the actual data/models so they aren't uploaded to github, but keep the folders)
+data/*.csv
+models/*.pkl
+
+# OS generated files
+.DS_Store
+Thumbs.db
